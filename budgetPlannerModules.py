@@ -25,7 +25,7 @@ def view_current_plan(data):
     print(f"Total expenses are: ${total}")
     print(f"Savings are: ${savings}")
     if savings < 0:
-        print("⚠️ You're in debt!!! ⚠️")
+        print("⚠️ You're in debt! Spend less! ⚠️")
 
 def change_budget():
     while True:
