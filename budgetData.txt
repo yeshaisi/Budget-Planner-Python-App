@@ -1,0 +1,3 @@
+budget,500.0
+balls,40.0
+gas money,50.0
